@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>MiniCraft Mobile 3D</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div class="top-row">
+        <div id="crosshair">+</div>
+        <div id="stats">Yükleniyor...</div>
+      </div>
+      <div id="mobileControls">
+        <div class="left-controls">
+          <div id="movePad" class="pad">
+            <div id="moveKnob" class="knob"></div>
+          </div>
+        </div>
+        <div class="right-controls">
+          <div id="lookPad" class="pad">
+            <div id="lookKnob" class="knob"></div>
+          </div>
+          <div class="buttons">
+            <button id="jumpBtn">Zıpla</button>
+            <button id="placeBtn">Blok +</button>
+            <button id="breakBtn">Blok -</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
